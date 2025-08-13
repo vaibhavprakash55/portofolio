@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaibhav Prakash | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(to right, #eef2f3, #8e9eab);
+    }
+  </style>
+</head>
+<body class="text-gray-800">
+  <!-- Navbar -->
+  <nav class="bg-white shadow p-4 flex justify-between items-center fixed w-full top-0 z-50" data-aos="fade-down">
+    <h1 class="text-2xl font-bold">Vaibhav Prakash</h1>
+    <div>
+      <a href="#projects" class="mx-2 hover:text-blue-500 transition">Projects</a>
+      <a href="#skills" class="mx-2 hover:text-blue-500 transition">Skills</a>
+      <a href="#contact" class="mx-2 hover:text-blue-500 transition">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="text-center py-20 bg-gradient-to-r from-blue-200 to-blue-400 mt-16" data-aos="fade-up">
+    <h2 class="text-5xl font-extrabold mb-4">Hello, I'm Vaibhav 👋</h2>
+    <p class="text-lg max-w-xl mx-auto">B.Tech CSE Student | Web Developer | AI Enthusiast | Stock Market Learner</p>
+    <div class="mt-6 flex justify-center space-x-4">
+      <a href="#contact" class="bg-blue-600 text-white px-6 py-3 rounded-full hover:bg-blue-700 transition duration-300">Contact Me</a>
+      <a href="resume.pdf" download class="bg-green-600 text-white px-6 py-3 rounded-full hover:bg-green-700 transition duration-300">Download Resume</a>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-12 px-6" data-aos="zoom-in">
+    <h3 class="text-4xl font-bold text-center mb-10">Technical Skills</h3>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+      <div class="bg-white p-6 shadow rounded-full text-center hover:scale-105 transform transition">C, C++, Python</div>
+      <div class="bg-white p-6 shadow rounded-full text-center hover:scale-105 transform transition">Java (Module 1)</div>
+      <div class="bg-white p-6 shadow rounded-full text-center hover:scale-105 transform transition">HTML5, CSS3, JavaScript</div>
+      <div class="bg-white p-6 shadow rounded-full text-center hover:scale-105 transform transition">Flask (Learning), API Integration</div>
+      <div class="bg-white p-6 shadow rounded-full text-center hover:scale-105 transform transition">SQL (MySQL - Learning)</div>
+      <div class="bg-white p-6 shadow rounded-full text-center hover:scale-105 transform transition">Git, GitHub, VS Code</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-12 px-6 bg-gradient-to-r from-gray-200 to-gray-400">
+    <h3 class="text-4xl font-bold text-center mb-10" data-aos="fade-right">Projects</h3>
+    <div class="max-w-5xl mx-auto grid gap-8">
+      <div class="bg-white p-6 rounded-full shadow hover:scale-105 transform transition text-center" data-aos="fade-up">
+        <h4 class="text-xl font-bold mb-2">Stock Market Dashboard (In Progress)</h4>
+        <p>Flask, Python, HTML, CSS, yfinance - Real-time stock data dashboard with portfolio management.</p>
+      </div>
+      <div class="bg-white p-6 rounded-full shadow hover:scale-105 transform transition text-center" data-aos="fade-up" data-aos-delay="100">
+        <h4 class="text-xl font-bold mb-2">Restaurant Website</h4>
+        <p>HTML, CSS, JavaScript - Multi-page responsive UI for restaurant menu and design.</p>
+      </div>
+      <div class="bg-white p-6 rounded-full shadow hover:scale-105 transform transition text-center" data-aos="fade-up" data-aos-delay="200">
+        <h4 class="text-xl font-bold mb-2">AI Chatbot (Goal Project)</h4>
+        <p>Python CLI - Personalized chatbot using OpenAI/Gemini (Planned).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-12 px-6 bg-white" data-aos="fade-in">
+    <h3 class="text-4xl font-bold text-center mb-10">Contact</h3>
+    <div class="text-center">
+      <p class="mb-2">Email: <a href="mailto:vaibhav.pn099@gmail.com" class="text-blue-600">vaibhav.pn099@gmail.com</a></p>
+      <p class="mb-4">Phone: +91-8709471082</p>
+      <div class="mt-4">
+        <a href="#" class="mx-2 text-2xl text-gray-700 hover:text-black transition"><i class="fab fa-github"></i></a>
+        <a href="#" class="mx-2 text-2xl text-blue-600 hover:text-blue-800 transition"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center py-4 bg-gray-900 text-white mt-6">
+    © 2025 Vaibhav Prakash. All rights reserved.
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+</body>
+</html>
